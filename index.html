@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohr's Circle Calculator — plane stress | মোহরের বৃত্ত</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Mohr's Circle <small>মোহরের বৃত্ত</small></h1>
+<p>Plane stress: principal stresses, maximum shear, principal angle, stress on any plane, with a live circle. Tension +. Educational tool.</p></header>
+<main>
+<section class="card"><h2>Stress state (any consistent unit, e.g. MPa)</h2>
+<div class="row"><label>σx<input id="sx" type="number" step="any" value="80"></label><label>σy<input id="sy" type="number" step="any" value="-40"></label><label>τxy<input id="txy" type="number" step="any" value="30"></label>
+<label>Rotate plane θ (° ccw)<input id="th" type="number" step="any" value="20"></label></div>
+<p class="hint">τxy &gt; 0: shear on the +x face points in +y. The circle plots (σ, τ) with τ up. Rotating the element by θ counter-clockwise moves the point <b>clockwise</b> by 2θ on this plot.</p>
+<p id="err" class="err" role="alert"></p>
+<canvas id="cv" height="320"></canvas></section>
+<section class="card"><h2>Results / ফলাফল</h2><div id="res"></div></section>
+</main><footer>MIT · Heijahid · Educational tool, no warranty.</footer>
+<script src="mohr.js"></script><script src="app.js"></script></body></html>
